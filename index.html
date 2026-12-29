@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For My Baby 💜</title>
+<style>
+body {
+  background: linear-gradient(135deg,#eadcff,#b78be8);
+  font-family: Georgia,serif;
+  text-align:center;
+  color:#593477;
+  padding:30px 10px;
+}
+.card {
+  background:#fffaff;
+  border-radius:25px;
+  padding:25px;
+  max-width:400px;
+  margin:auto;
+}
+h1 {color:#8e55bd;}
+button {
+  border:0;
+  border-radius:25px;
+  padding:15px 25px;
+  margin:10px;
+  font-size:17px;
+}
+.yes {background:#965fc5;color:white;}
+.no {background:#eadcff;color:#593477;}
+img {width:100%;border-radius:18px;}
+#surprise {display:none;}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>💜 Hiii My Baby! 💜</h1>
+<p>From your one and only,<br><b>You Pwinces ♡</b></p>
+
+<img id="photo" src="https://placehold.co/400x300/e9d5ff/7040a0?text=Our+Memories">
+
+<p>Upload gambar korang 💗</p>
+<input type="file" accept="image/*"
+onchange="document.getElementById('photo').src=URL.createObjectURL(this.files[0])">
+
+<h2>Will you be my Valentine? 🥺</h2>
+
+<button class="yes" onclick="document.getElementById('surprise').style.display='block'">
+YES 💜
+</button>
+
+<button class="no" onclick="this.innerText='HEHE TRY AGAIN 😝'">
+NO 🙄
+</button>
+
+<div id="surprise">
+<h1>YAYYYYY! 🥹💜</h1>
+<p>haii babyy , hehehe i miss you a lot laaa hihi loveyouu muah</p>
+<p>Thank you for everything selama 6 bulan ni heheh. I love you sooo much, please jangan cari lain 🥺 loveyouu muahh 💋❤️🌹</p>
+</div>
+</div>
+</body>
+</html>
